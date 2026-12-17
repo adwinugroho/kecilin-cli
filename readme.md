@@ -77,3 +77,14 @@ cargo build --release
 ```
 cargo uninstall kecilin-cli
 ```
+
+## Built with
+
+- [lopdf](https://github.com/J-F-Liu/lopdf) for reading and writing PDFs
+- [image](https://github.com/image-rs/image) for JPEG/PNG decoding, encoding and resizing
+- [zune-jpeg](https://github.com/etemesi254/zune-image) for CMYK JPEG decoding
+- [clap](https://github.com/clap-rs/clap) for the command-line interface
+
+## License
+
+MIT
